@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samary for Teens | Your Space</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #f9f9f9; }
+        
+        /* Banner Styles */
+        .hero-banner {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1529007481358-34945ad3913e?q=80&w=2070');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        
+        .hero-content h1 { font-size: 3.5rem; margin-bottom: 10px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .hero-content p { font-size: 1.2rem; }
+
+        /* Gallery Styles */
+        .gallery-container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+        .gallery-title { text-align: center; color: #333; margin-bottom: 30px; }
+        
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .photo-card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .photo-card:hover { transform: scale(1.03); }
+        .photo-card img { width: 100%; height: 200px; object-fit: cover; }
+        .photo-card p { padding: 10px; font-size: 0.9rem; color: #666; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header class="hero-banner">
+        <div class="hero-content">
+            <h1>Samary for Teens</h1>
+            <p>Read. Create. Connect.</p>
+        </div>
+    </header>
+
+    <main class="gallery-container">
+        <h2 class="gallery-title">Inside Samary</h2>
+        <div class="photo-grid">
+            <div class="photo-card">
+                <img src="https://images.unsplash.com/photo-1521714161819-15534968fc5f?w=500" alt="Reading Corner">
+                <p>Comfy Reading Nooks</p>
+            </div>
+            <div class="photo-card">
+                <img src="https://images.unsplash.com/photo-1544928147-79a2dbc1f389?w=500" alt="Graphic Novels">
+                <p>New Graphic Novels</p>
+            </div>
+            <div class="photo-card">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=500" alt="Tech Hub">
+                <p>Maker Space & Tech</p>
+            </div>
+            <div class="photo-card">
+                <img src="https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?w=500" alt="Study Group">
+                <p>Collaborative Study</p>
+            </div>
+            <div class="photo-card">
+                <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=500" alt="Bookshelves">
+                <p>Our YA Collection</p>
+            </div>
+            <div class="photo-card">
+                <img src="https://images.unsplash.com/photo-1568992687947-868a62a9f521?w=500" alt="Gaming Zone">
+                <p>Gaming Afternoons</p>
+            </div>
+            <div class="photo-card">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500" alt="Workshops">
+                <p>Creative Workshops</p>
+            </div>
+            <div class="photo-card">
+                <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=500" alt="Quiet Zone">
+                <p>Quiet Focus Areas</p>
+            </div>
+            <div class="photo-card">
+                <img src="https://images.unsplash.com/photo-1550592704-6c76defa9985?w=500" alt="Outdoor Reading">
+                <p>Outdoor Garden Space</p>
+            </div>
+            <div class="photo-card">
+                <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?w=500" alt="Discovery">
+                <p>Discover Something New</p>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
